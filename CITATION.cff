@@ -1,0 +1,64 @@
+cff-version: 1.2.0
+message: "If you use PLAICraft or its dataloader, please cite the paper below."
+type: software
+title: "PLAICraft"
+date-released: 2025-07-25
+license: MIT
+repository-code: "https://github.com/plai-group/PLAICraft_public"
+url: "https://arxiv.org/abs/2505.12707"
+keywords:
+  - embodied-ai
+  - dataset
+  - multimodal
+  - minecraft
+  - vision-speech-action
+  - dataloader
+authors:
+  - family-names: "He"
+    given-names: "Yingchen"
+  - family-names: "Weilbach"
+    given-names: "Christian D."
+  - family-names: "Wojciechowska"
+    given-names: "Martyna E."
+  - family-names: "Sun"
+    given-names: "Yiyuan"
+  - family-names: "Yoo"
+    given-names: "Jason"
+  - family-names: "Zhang"
+    given-names: "Yuxuan"
+  - family-names: "Adekanye"
+    given-names: "Oluwanifemi A."
+  - family-names: "Hsu"
+    given-names: "Chia-Hong"
+  - family-names: "Lioutas"
+    given-names: "Vasileios"
+  - family-names: "Wood"
+    given-names: "Frank"
+preferred-citation:
+  type: article
+  title: "PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI"
+  authors:
+    - family-names: "He"
+      given-names: "Yingchen"
+    - family-names: "Weilbach"
+      given-names: "Christian D."
+    - family-names: "Wojciechowska"
+      given-names: "Martyna E."
+    - family-names: "Sun"
+      given-names: "Yiyuan"
+    - family-names: "Yoo"
+      given-names: "Jason"
+    - family-names: "Zhang"
+      given-names: "Yuxuan"
+    - family-names: "Adekanye"
+      given-names: "Oluwanifemi A."
+    - family-names: "Hsu"
+      given-names: "Chia-Hong"
+    - family-names: "Lioutas"
+      given-names: "Vasileios"
+    - family-names: "Wood"
+      given-names: "Frank"
+  year: 2025
+  journal: "arXiv preprint arXiv:2505.12707"
+  doi: "10.48550/arXiv.2505.12707"
+  url: "https://arxiv.org/abs/2505.12707"
